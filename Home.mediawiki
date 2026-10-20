@@ -5,7 +5,7 @@ Welcome to the essai wiki!
 
 
 
-## Insertion d'un texte barré
+# Insertion d'un texte barré
 
 **~~Gras et barré~~**
 ~~Ancienne version~~ → **nouvelle version**
