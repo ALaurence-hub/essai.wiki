@@ -1,9 +1,10 @@
 Welcome to the essai wiki!
-### Insertion d'image
+# Insertion d'image
 [[https://raw.githubusercontent.com/ALaurence-hub/essai/main/image/moi.jpg|alt=moi]]
 
 
 
-### Insertion d'un texte barré
+# Insertion d'un texte barré
+
 **~~Gras et barré~~**
 ~~Ancienne version~~ → **nouvelle version**
